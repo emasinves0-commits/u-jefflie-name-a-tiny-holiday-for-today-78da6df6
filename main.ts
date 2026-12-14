@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Unphotographed Day: do one small lovely thing, take no photo, and tell nobody until tomorrow — it happened just for you.";
+  "Chain Link Day: find who made your lunch and who took your trash, then hand each a single grape with no explanation.";
 
 const MAX_CHARS = 140;
 const OUT_DIR = "/output";
